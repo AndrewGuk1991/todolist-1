@@ -1,0 +1,36 @@
+.app {
+  padding: 30px;
+  display: flex;
+}
+
+.app > div {
+  margin-right: 50px;
+}
+
+.todolist {
+  background-color: cornflowerblue;
+  border: 2px solid gray;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.btn-active-filter {
+  background-color: blue;
+  border-radius: 3px;
+  border: 2px solid blue;
+  color: white;
+}
+
+.task {
+  font-weight: bold;
+}
+
+.task-done {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+.error {
+  border: 2px solid red;
+  outline: none;
+}
